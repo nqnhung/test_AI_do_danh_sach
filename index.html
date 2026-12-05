@@ -34,8 +34,14 @@
   <main class="app-shell">
     <div id="tab2HeadingWrap" class="tab-heading hide">
       <h1 id="pageMainTitle">Điều phối &amp; Xếp lượt thi</h1>
-    </div>
+      <div id="zaloQrBox" class="hide"
+        style="text-align: center; margin: 24px auto; padding: 24px; background: #fff; border-radius: 16px; width: fit-content; box-shadow: 0 6px 20px rgba(0,0,0,0.12);">
+        <img src="images/qr-zalo.jpg" alt="Mã QR Zalo"
+          style="width: 300px; height: auto; display: block; margin: 0 auto 12px; border-radius: 8px;" />
+        <div style="color: #0f172a; font-weight: 700; font-size: 16px;">Quét mã QR để chat Zalo: 0583488879</div>
+      </div>
 
+    </div>
     <!-- TAB 2: ĐIỀU PHỐI & XẾP LƯỢT THI -->
     <div id="viewTab2" class="hide">
       <div class="card">
@@ -84,7 +90,8 @@
         <div class="card">
           <div class="card-head">
             <h2>Tra Cứu Danh Sách <br> Thi Sát Hạch</h2>
-            <button type="button" class="btn-sm" onclick="document.getElementById('file').click()">+ Nhập Excel / CSV</button>
+            <button type="button" class="btn-sm" onclick="document.getElementById('file').click()">+ Nhập Excel /
+              CSV</button>
           </div>
           <input type="file" id="file" accept=".xlsx,.xls,.csv" class="hide">
           <p id="noFileHint" class="mut" style="margin:0">Chọn file .xlsx, .xls hoặc .csv để bắt đầu đối chiếu.</p>
@@ -145,7 +152,7 @@
           <div id="result"></div>
         </div>
 
-       <!-- ĐƠN VỊ / ĐẦU MỐI -->
+        <!-- ĐƠN VỊ / ĐẦU MỐI -->
         <div class="card mgr-card">
           <div class="card-head">
             <h2>Đơn vị / Đầu mối</h2>
@@ -163,7 +170,8 @@
               <strong id="step2Target">—</strong>
               <div class="row" style="margin-top:8px;flex-wrap:wrap">
                 <span class="mut" style="color:inherit">Đọc, gõ ở trên hoặc bấm nút nhanh bên dưới</span>
-                <button id="skipMgrBtn" class="sec" style="padding:4px 10px;font-size:12px;margin-left:auto">Bỏ qua</button>
+                <button id="skipMgrBtn" class="sec" style="padding:4px 10px;font-size:12px;margin-left:auto">Bỏ
+                  qua</button>
               </div>
             </div>
 
@@ -194,7 +202,8 @@
               </p>
             </div>
 
-            <div id="mgrSummaryWrap" class="hide" style="margin-top:10px;padding-top:8px;border-top:1px solid var(--bd)">
+            <div id="mgrSummaryWrap" class="hide"
+              style="margin-top:10px;padding-top:8px;border-top:1px solid var(--bd)">
               <span class="mut" style="font-weight:600">Phân bổ theo người quản lý:</span>
               <div id="mgrSummary" class="chips" style="margin-top:6px"></div>
             </div>
@@ -212,7 +221,7 @@
           <div class="row" style="margin-top:12px;flex-wrap:wrap;gap:8px">
             <button id="btnClearSession" class="btn-black" style="flex:0"
               title="Xóa phiên làm việc hiện tại và xóa toàn bộ dữ liệu đã dò, danh sách thiếu, người quản lý...">
-              🗑️ Xóa phiên làm việc
+              Xóa phiên làm việc
             </button>
             <button id="exp" class="sec" title="Xuất danh sách các tên bị thiếu">Xuất DS thiếu</button>
             <button id="reset" class="sec">Làm lại</button>
@@ -261,7 +270,8 @@
           <div class="progress-track">
             <div id="liveProgressBar" class="progress-fill"></div>
           </div>
-          <span id="liveProgressText" class="mut" style="min-width:88px;text-align:right;font-weight:600">0 / 0 (0%)</span>
+          <span id="liveProgressText" class="mut" style="min-width:88px;text-align:right;font-weight:600">0 / 0
+            (0%)</span>
         </div>
 
         <div class="live-toolbar">
