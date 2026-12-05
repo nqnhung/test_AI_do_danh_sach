@@ -92,7 +92,7 @@ body{
   padding:12px 14px;margin-bottom:12px;
 }
 .card-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px}
-.card h2{font-size:12.5px;margin:0;color:var(--mut);text-transform:uppercase;letter-spacing:.03em;font-weight:700}
+.card h2{font-size:12.5px;margin:0;color:black;text-transform:uppercase;letter-spacing:.03em;font-weight:700}
 .row{display:flex;gap:8px;align-items:center}
 
 input[type=text],select{
@@ -330,8 +330,101 @@ input[type=text],input[type=password],select{
 }
 input[type=text]:focus,input[type=password]:focus,select:focus{outline:2px solid var(--ac);outline-offset:-1px}
 
-
 @keyframes pulseDot{
   0%,100%{transform:scale(1);opacity:1}
   50%{transform:scale(1.15);opacity:.7}
+}
+/* === TỐI ƯU GIAO DIỆN ĐIỆN THOẠI (BẢN THẨM MỸ) === */
+@media (max-width: 768px) {
+  html, body {
+    overflow-x: hidden;
+    width: 100%;
+  }
+
+  /* 1. Phần đầu trang gọn gàng: Logo trái - Nút Giao diện phải, Menu chia 2 hàng cân đối */
+  .nav-inner {
+    padding: 10px 12px !important;
+    gap: 8px !important;
+  }
+  .nav-left {
+    width: 100% !important;
+    justify-content: space-between !important;
+  }
+  .nav-links {
+    width: 100% !important;
+    border-left: none !important;
+    padding: 8px 0 0 !important;
+    margin-top: 4px !important;
+    border-top: 1px solid var(--bd-soft) !important;
+    display: grid !important;
+    grid-template-columns: repeat(3, 1fr) !important; /* Chia đều 3 tab trên 1 hàng */
+    gap: 6px !important;
+  }
+  .nav-item {
+    text-align: center !important;
+    font-size: 12px !important;
+    padding: 7px 4px !important;
+    background: var(--bg) !important;
+  }
+  .nav-item.active {
+    background: var(--ac) !important;
+    color: #fff !important;
+  }
+  /* Nút xanh "TÔI SẼ GIÚP BẠN" kéo dài full chiều ngang, bo góc đẹp.
+     Dùng .nav-item.btn-noel-ai (2 class) để thắng rule .nav-item ở trên,
+     nếu không nền xanh sẽ bị đè thành màu xám nhạt. */
+  .nav-links .nav-item.btn-noel-ai {
+    grid-column: 1 / -1 !important;
+    width: 100% !important;
+    padding: 8px !important;
+    font-size: 12.5px !important;
+    background: linear-gradient(135deg, #16a34a, #15803d) !important;
+    color: #fff !important;
+    border-radius: 8px !important;
+  }
+  .nav-right {
+    position: absolute !important;
+    top: 10px !important;
+    right: 12px !important;
+  }
+  .file-badge {
+    display: none !important; /* Ẩn bớt nhãn tên file thừa ở trên cùng cho đỡ rối */
+  }
+
+  /* 2. Khung nội dung chính thoáng đãng */
+  .app-shell {
+    padding: 12px 12px 84px !important;
+    width: 100% !important;
+  }
+  .workspace {
+    grid-template-columns: 1fr !important;
+    gap: 12px !important;
+  }
+  .card {
+    border-radius: 12px !important;
+    padding: 14px !important;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04) !important;
+  }
+
+  /* 3. Ô thống kê bo tròn mềm mại hơn */
+  .stats {
+    gap: 6px !important;
+  }
+  .stats div {
+    border-radius: 10px !important;
+    padding: 10px 4px !important;
+  }
+  .stats b {
+    font-size: 17px !important;
+  }
+
+  /* 4. Các hàng nút bấm tự động rớt dòng đều đặn */
+  .row, .card-head {
+    flex-wrap: wrap !important;
+    gap: 8px !important;
+  }
+  button, select, input {
+    max-width: 100% !important;
+    font-size: 13.5px !important;
+  }
 }

@@ -107,9 +107,9 @@ function sendAI() {
       keys: ["giá", "học phí", "a1", "hạng a"],
       ans: `<b>Học phí trọn gói:</b><br>
 • Hạng A1: <b style="color:#d93025">750.000đ</b><br>
-• Hạng B1 (Tự động): <b style="color:#d93025">18.500.000đ</b><br>
-• Hạng B2 (Số sàn): <b style="color:#d93025">17.900.000đ</b><br>
-• Hạng C: <b style="color:#d93025">21.000.000đ</b><br>
+• Hạng A: <b style="color:#d93025">2.000.000đ</b><br>
+• Hạng B2 (Số sàn): <b style="color:#d93025"></b><br>
+• Hạng C: <b style="color:#d93025"></b><br>
 <i>(Gồm lệ phí thi & xe cảm ứng)</i>`
     },
     {
@@ -117,7 +117,7 @@ function sendAI() {
       ans: `<b>Hồ sơ gồm:</b><br>
 1. <b style="color:#0056b3">Bản sao CCCD</b> (không cần công chứng)<br>
 2. <b style="color:#0056b3">Giấy khám sức khỏe</b> lái xe<br>
-3. <b style="color:#0056b3">06 ảnh 3x4</b> nền xanh <i style="color:#188038">(chụp miễn phí tại trung tâm)</i>`
+3. <b style="color:#0056b3">1 ảnh 3x4, 1 ảnh 4x6</b> nền xanh hoặc trắng <i style="color:#188038"></i>`
     },
     {
       keys: ["lịch"],
