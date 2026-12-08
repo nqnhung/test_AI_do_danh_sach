@@ -1,5 +1,5 @@
 # TÀI LIỆU YÊU CẦU NGHIỆP VỤ (BRD)
-## Hệ thống Dò Danh Sách Hồ Sơ – Xem Live & Gán Người Quản Lý
+## Hệ Thống Dò Danh Sách & Điều Phối Sát Hạch (Bản Demo)
 
 **Phiên bản:** 1.0  
 **Ngày lập:** 03/12/2026  
