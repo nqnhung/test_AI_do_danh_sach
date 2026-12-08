@@ -24,7 +24,7 @@ function switchTab(t) {
   const titleEl = document.getElementById("pageMainTitle");
   if (titleEl) {
     titleEl.textContent = t === 2
-      ? "Điều phối & Xếp lượt thi"
+      ? "[DEMO] ĐIỀU PHỐI & XẾP LƯỢT THI"
       : (t === 3 ? "Tool Kết File" : "Dò danh sách hồ sơ");
   }
   if (t === 2) renderQueueRooms();
