@@ -390,7 +390,7 @@ function save() {
 function updateFileUI() {
   const badge = $('fileBadge'), hint = $('noFileHint');
   const has = rows.length > 0;
-  if (has) badge.textContent = (fileName || 'Danh sách đã nạp') + ' (' + nameEntries.length + ' hồ sơ)';
+  if (has) badge.textContent = 'Bạn đang ở chế độ DEMO';
   badge.classList.toggle('hide', !has);
   hint.classList.toggle('hide', has);
 }
