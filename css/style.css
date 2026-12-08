@@ -92,7 +92,7 @@ body{
   padding:12px 14px;margin-bottom:12px;
 }
 .card-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px}
-.card h2{font-size:12.5px;margin:0;color:black;text-transform:uppercase;letter-spacing:.03em;font-weight:700}
+.card h2{font-size:12.5px;margin:0;color:var(--tx);text-transform:uppercase;letter-spacing:.03em;font-weight:700}
 .row{display:flex;gap:8px;align-items:center}
 
 input[type=text],select{
