@@ -1,5 +1,5 @@
 # TÀI LIỆU YÊU CẦU NGHIỆP VỤ (BRD)
-## Hệ Thống Dò Danh Sách & Điều Phối Sát Hạch (Bản Demo)
+## Hệ Thống Dò Danh Sách & Điều Phối Sát Hạch
 
 **Phiên bản:** 1.0  
 **Ngày lập:** 03/12/2026  
