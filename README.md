@@ -18,7 +18,7 @@
 ---
 
 ## 📊 Luồng nghiệp vụ tổng quát
-![Luồng nghiệp vụ tổng quát](./images/business-flow.png)
+![Luồng nghiệp vụ tổng quát](./images/business-flow_DoDanhSachAI.png)
 
 ---
 
